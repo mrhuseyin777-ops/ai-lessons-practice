@@ -1,0 +1,36 @@
+[
+    {
+        "name": "Hüseyn Hüseynov",
+        "experience_years": 7,
+        "skills": [
+            "Python",
+            "Spring",
+            "Flutter"
+        ]
+    },
+    {
+        "name": "Murad Əliyev",
+        "experience_years": 5,
+        "skills": [
+            "Java",
+            "Spring",
+            "Flutter"
+        ]
+    },
+    {
+        "name": "Elcan Məmmədov",
+        "experience_years": 1,
+        "skills": [
+            "Java",
+            "Python"
+        ]
+    },
+    {
+        "name": "Nail Ömərov",
+        "experience_years": 3,
+        "skills": [
+            "Django",
+            "Python"
+        ]
+    }
+]

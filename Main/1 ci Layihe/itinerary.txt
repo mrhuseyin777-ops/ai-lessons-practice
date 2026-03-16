@@ -1,0 +1,14 @@
+Şəhər: baki
+Gün sayı: 2
+========================================
+
+Gün 1
+  - Qız Qalası (2 saat)
+  - Şirvanşahlar Sarayı (3 saat)
+  - Dənizkənarı Bulvar (2 saat)
+
+Gün 2
+  - İçərişəhər gəzintisi (2 saat)
+  - Miniatür Kitab Muzeyi (1 saat)
+  - Nizami küçəsi (2 saat)
+
